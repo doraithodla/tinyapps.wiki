@@ -10,6 +10,6 @@ A longer term goal is to have them as web services with well-thought-out APIs.
 
 Here is the list.
 
-* [RSS Feed Reader]
-* [Topic Extractor]
+* [[RSS Feed Reader]]
+* [[Topic Extractor]]
 
